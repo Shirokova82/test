@@ -1,0 +1,830 @@
+
+<style>
+@font-face {
+  font-family: 'Overpass';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('https://fonts.gstatic.com/s/overpass/v19/qFda35WCmI96Ajtm83upeyoaX6QPnlo6_PPrOQ.ttf') format('truetype');
+}
+@font-face {
+  font-family: 'Overpass';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url('https://fonts.gstatic.com/s/overpass/v19/qFda35WCmI96Ajtm83upeyoaX6QPnlo6IvTrOQ.ttf') format('truetype');
+}
+@font-face {
+  font-family: 'Overpass';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('https://fonts.gstatic.com/s/overpass/v19/qFda35WCmI96Ajtm83upeyoaX6QPnlo6G_TrOQ.ttf') format('truetype');
+}
+@font-face {
+  font-family: 'Sofia Sans Extra Condensed';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url('https://fonts.gstatic.com/s/sofiasansextracondensed/v6/raxdHjafvdAIOju4GcIfJH0i7zi50X3zRtuLNiMS0d6iDr-MD5Si9NGLGm-Efw.ttf') format('truetype');
+}
+
+#mm-home-v2 {
+  --ink: #06376B;
+  --teal: #21A9AC;
+  --deep: #07516A;
+  --soft: #DDEFF0;
+  box-sizing: border-box;
+  width: 100%;
+  background: #fff;
+  color: var(--ink);
+  font: 400 17px/1.3 'Overpass', Arial, sans-serif;
+  -webkit-text-size-adjust: 100%;
+  isolation: isolate;
+  overflow: clip;
+}
+
+#mm-home-v2 * {
+  box-sizing: border-box;
+}
+
+#mm-home-v2 a {
+  color: inherit;
+  text-decoration: none;
+}
+
+#mm-home-v2 img {
+  display: block;
+  border: 0;
+}
+
+#mm-home-v2 .mm-shell {
+  width: min(100%, 1200px);
+  margin: 0 auto;
+  padding: 0 90px;
+}
+
+/* ШАПКА */
+
+#mm-home-v2 .mm-header {
+  display: flex !important;
+  position: relative !important;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  height: 100px;
+  visibility: visible !important;
+  opacity: 1 !important;
+  z-index: 5;
+}
+
+#mm-home-v2 .mm-logo {
+  display: block;
+  position: relative;
+  flex: 0 0 195px;
+  height: 96.2px;
+  overflow: hidden;
+}
+
+#mm-home-v2 .mm-logo img {
+  position: absolute;
+  top: -29.73%;
+  left: 0;
+  width: 102.4%;
+  height: auto;
+  max-width: none !important;
+}
+
+#mm-home-v2 .mm-nav {
+  display: flex;
+  align-items: center;
+  gap: 27px;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+#mm-home-v2 .mm-nav a {
+  padding: 10px 0;
+}
+
+#mm-home-v2 .mm-menu {
+  display: none;
+}
+
+/* ПЕРВЫЙ ЭКРАН — ДЕСКТОП */
+
+#mm-home-v2 .mm-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+  gap: 20px;
+  align-items: start;
+  position: relative;
+  padding-top: 10px;
+}
+
+#mm-home-v2 .mm-copy {
+  min-width: 0;
+  position: relative;
+  z-index: 2;
+  padding: 0 0 40px;
+}
+
+#mm-home-v2 h1,
+#mm-home-v2 h2 {
+  margin: 0;
+  font-family: 'Sofia Sans Extra Condensed', sans-serif;
+  font-weight: 800;
+  font-style: normal;
+  letter-spacing: -.6px;
+  text-transform: none;
+  color: var(--ink);
+}
+
+#mm-home-v2 h1 {
+  font-size: 72px;
+  line-height: .72;
+}
+
+#mm-home-v2 .mm-line {
+  display: block;
+}
+
+#mm-home-v2 .mm-accent {
+  color: var(--teal);
+}
+
+#mm-home-v2 .mm-mobile-title {
+  display: none;
+}
+
+#mm-home-v2 .mm-intro {
+  max-width: 520px;
+  font-size: 18px;
+  line-height: 1.25;
+  margin: 20px 0 22px;
+}
+
+#mm-home-v2 .mm-actions {
+  display: flex;
+  gap: 20px;
+}
+
+#mm-home-v2 a.mm-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  min-width: 156px;
+  min-height: 48px;
+  padding: 10px 28px;
+  border: 1.5px solid var(--teal);
+  border-radius: 7px;
+  background: #fff;
+  color: var(--deep);
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+#mm-home-v2 a.mm-primary {
+  min-width: 185px;
+  background: var(--teal);
+  color: #fff;
+}
+
+#mm-home-v2 a:focus-visible,
+#mm-home-v2 button:focus-visible {
+  outline: 3px solid var(--deep);
+  outline-offset: 4px;
+}
+
+#mm-home-v2 .mm-hero-image {
+  height: 490px;
+  margin-top: -60px;
+  margin-right: -85px;
+  overflow: hidden;
+  -webkit-mask-image:
+    linear-gradient(to right, transparent, #000 12%, #000 94%, transparent),
+    linear-gradient(to bottom, transparent, #000 8%, #000 94%, transparent);
+  -webkit-mask-composite: source-in;
+  mask-image:
+    linear-gradient(to right, transparent, #000 12%, #000 94%, transparent),
+    linear-gradient(to bottom, transparent, #000 8%, #000 94%, transparent);
+  mask-composite: intersect;
+}
+
+#mm-home-v2 .mm-hero-image img {
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  object-fit: cover;
+  object-position: 100% 50%;
+}
+
+#mm-home-v2 .mm-phone-image {
+  display: none;
+}
+
+/* ОБ АВТОРЕ — ДЕСКТОП */
+
+#mm-home-v2 .mm-about {
+  display: grid;
+  grid-template-columns: 290px minmax(0, 1fr);
+  gap: 55px;
+  padding: 0 0 25px;
+  align-items: start;
+  scroll-margin-top: 20px;
+}
+
+#mm-home-v2 .mm-about-image {
+  height: 390px;
+  overflow: hidden;
+  -webkit-mask-image:
+    linear-gradient(to right, transparent, #000 10%, #000 85%, transparent),
+    linear-gradient(to bottom, transparent, #000 5%, #000 95%, transparent);
+  -webkit-mask-composite: source-in;
+  mask-image:
+    linear-gradient(to right, transparent, #000 10%, #000 85%, transparent),
+    linear-gradient(to bottom, transparent, #000 5%, #000 95%, transparent);
+  mask-composite: intersect;
+}
+
+#mm-home-v2 .mm-about-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 12% 50%;
+}
+
+#mm-home-v2 .mm-about-copy {
+  padding-top: 38px;
+}
+
+#mm-home-v2 h2 {
+  font-size: 56px;
+  line-height: .9;
+  margin-bottom: 13px;
+}
+
+#mm-home-v2 .mm-role {
+  font-size: 21px;
+  font-weight: 700;
+  line-height: 1.15;
+  margin: 0 0 19px;
+}
+
+#mm-home-v2 .mm-education {
+  font-size: 16px;
+  line-height: 1.25;
+  margin: 0 0 23px;
+}
+
+#mm-home-v2 .mm-bio {
+  font-size: 16px;
+  line-height: 1.3;
+  margin: 0;
+}
+
+/* СКРЫВАЕМ ОБЩУЮ ШАПКУ TILDA */
+
+body:has(#mm-home-v2) #t-header {
+  display: none !important;
+}
+
+/* ПЛАНШЕТ */
+
+@media (min-width: 768px) and (max-width: 1100px) {
+  #mm-home-v2 .mm-shell {
+    padding-inline: 45px;
+  }
+
+  #mm-home-v2 h1 {
+    font-size: clamp(50px, 6.7vw, 72px);
+  }
+
+  #mm-home-v2 .mm-hero-image {
+    height: 440px;
+    margin-right: -40px;
+  }
+
+  #mm-home-v2 .mm-intro {
+    font-size: 16px;
+  }
+
+  #mm-home-v2 .mm-nav {
+    gap: 19px;
+    font-size: 14px;
+  }
+
+  #mm-home-v2 .mm-about {
+    grid-template-columns: 270px minmax(0, 1fr);
+    gap: 45px;
+  }
+
+  #mm-home-v2 .mm-actions {
+    gap: 14px;
+  }
+
+  #mm-home-v2 a.mm-button {
+    min-width: 125px;
+    padding-inline: 20px;
+  }
+
+  #mm-home-v2 a.mm-primary {
+    min-width: 165px;
+  }
+}
+
+/* МОБИЛЬНАЯ ВЕРСИЯ — ОТДЕЛЬНАЯ КОМПОЗИЦИЯ */
+
+@media (max-width: 767px) {
+  #mm-home-v2 {
+    width: 100%;
+    margin: 0;
+    padding: 0 !important;
+    background: #fff !important;
+    overflow: clip;
+  }
+
+  #mm-home-v2 .mm-shell {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    padding: 0 !important;
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+    background: #fff;
+  }
+
+  /* ЛОГОТИП И МЕНЮ */
+
+  #mm-home-v2 .mm-header {
+    height: 64px;
+    padding: 0 14px;
+    gap: 8px;
+  }
+
+  #mm-home-v2 .mm-logo {
+    flex: 0 0 116px;
+    width: 116px;
+    height: 57px;
+    margin-left: 32px;
+  }
+
+  #mm-home-v2 .mm-menu {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    flex-shrink: 0;
+    width: 40px;
+    height: 44px;
+    padding: 7px;
+    border: 0;
+    background: transparent;
+    color: var(--ink);
+    cursor: pointer;
+  }
+
+  #mm-home-v2 .mm-menu i {
+    display: block;
+    width: 20px;
+    height: 2px;
+    background: currentColor;
+  }
+
+  #mm-home-v2 .mm-nav {
+    display: none;
+    position: absolute;
+    top: 62px;
+    left: 0;
+    right: 0;
+    z-index: 20;
+    padding: 10px 18px;
+    background: #fff;
+    box-shadow: 0 4px 12px #06376b20;
+    font-size: 15px;
+  }
+
+  #mm-home-v2 .mm-nav.is-open {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+  }
+
+  #mm-home-v2 .mm-nav a {
+    padding: 10px 0;
+  }
+
+  /* ПЕРВЫЙ ЭКРАН
+     ФОТО И ТЕКСТ БОЛЬШЕ НЕ ДЕЛЯТ СЕТКУ */
+
+  #mm-home-v2 .mm-hero {
+    display: block;
+    position: relative;
+    min-height: 510px;
+    padding: 0;
+    overflow: hidden;
+    border-bottom: 1px solid var(--soft);
+    isolation: isolate;
+  }
+
+  #mm-home-v2 .mm-desktop-title,
+  #mm-home-v2 .mm-hero-image {
+    display: none;
+  }
+
+  #mm-home-v2 .mm-mobile-title {
+    display: block;
+  }
+
+  /* ФОТО СЛЕВА:
+     ШИРЕ ПОЛОВИНЫ ЭКРАНА */
+
+  #mm-home-v2 .mm-phone-image {
+    display: block;
+    position: absolute;
+    z-index: 0;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    width: 65%;
+    height: 100%;
+    min-height: 0;
+    margin: 0;
+    overflow: hidden;
+    -webkit-mask-image:
+      linear-gradient(
+        to right,
+        #000 0%,
+        #000 74%,
+        transparent 100%
+      );
+    mask-image:
+      linear-gradient(
+        to right,
+        #000 0%,
+        #000 74%,
+        transparent 100%
+      );
+  }
+
+  #mm-home-v2 .mm-phone-image img {
+    position: absolute;
+    inset: 0;
+    display: block;
+    width: 100%;
+    height: 100%;
+    max-width: none;
+    object-fit: cover;
+    object-position: 19% center;
+  }
+
+  /* ТЕКСТ СПРАВА:
+     НИЖНИЙ КРАЙ СОВПАДАЕТ
+     С НИЖНИМ КРАЕМ ПЕРВОГО ЭКРАНА */
+
+  #mm-home-v2 .mm-copy {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    position: relative;
+    z-index: 2;
+    width: 54%;
+    min-height: 510px;
+    margin: 0 0 0 auto;
+    padding: 0 12px 14px 5px;
+    background: transparent;
+  }
+
+  #mm-home-v2 h1 {
+    font-size: clamp(24px, 6.6vw, 31px);
+    line-height: .96;
+    letter-spacing: -.25px;
+    margin: 0;
+    overflow-wrap: normal;
+  }
+
+  #mm-home-v2 .mm-line {
+    display: block;
+  }
+
+  #mm-home-v2 .mm-intro {
+    font-size: clamp(11px, 3vw, 13px);
+    line-height: 1.28;
+    margin: 13px 0 14px;
+    max-width: none;
+  }
+
+  #mm-home-v2 .mm-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    width: 100%;
+    margin: 0;
+  }
+
+  #mm-home-v2 a.mm-button,
+  #mm-home-v2 a.mm-primary {
+    width: 100%;
+    min-width: 0;
+    min-height: 37px;
+    padding: 7px 8px;
+    border-radius: 5px;
+    font-size: 14px;
+    line-height: 1.2;
+    gap: 10px;
+  }
+
+  /* АННА ШИРОКОВА:
+     ПОЛНАЯ БИОГРАФИЯ */
+
+  #mm-home-v2 .mm-about {
+    display: block;
+    grid-template-columns: none;
+    gap: 0;
+    padding: 19px 17px 28px;
+    margin: 0;
+  }
+
+  #mm-home-v2 .mm-about-image {
+    display: none;
+  }
+
+  #mm-home-v2 .mm-about-copy {
+    padding: 0;
+    min-width: 0;
+  }
+
+  #mm-home-v2 h2 {
+    font-size: 35px;
+    line-height: .95;
+    margin: 0 0 9px;
+    letter-spacing: -.2px;
+  }
+
+  #mm-home-v2 .mm-role {
+    font-size: 15px;
+    line-height: 1.3;
+    margin: 0 0 12px;
+    text-wrap: balance;
+  }
+
+  #mm-home-v2 .mm-education {
+    font-size: 14px;
+    line-height: 1.43;
+    margin: 0 0 14px;
+    text-wrap: pretty;
+  }
+
+  #mm-home-v2 .mm-bio {
+    display: block;
+    font-size: 14px;
+    line-height: 1.45;
+    margin: 0;
+    text-wrap: pretty;
+  }
+}
+
+/* УЗКИЕ ТЕЛЕФОНЫ */
+
+@media (max-width: 360px) {
+  #mm-home-v2 .mm-hero,
+  #mm-home-v2 .mm-copy {
+    min-height: 480px;
+  }
+
+  #mm-home-v2 .mm-phone-image {
+    width: 66%;
+  }
+
+  #mm-home-v2 .mm-copy {
+    width: 56%;
+    padding-right: 8px;
+  }
+
+  #mm-home-v2 h1 {
+    font-size: 23px;
+  }
+
+  #mm-home-v2 .mm-intro {
+    font-size: 11px;
+  }
+
+  #mm-home-v2 .mm-logo {
+    margin-left: 22px;
+  }
+}
+</style>
+
+<div id="mm-home-v2">
+  <div class="mm-shell">
+
+    <header class="mm-header">
+      <a
+        href="/"
+        class="mm-logo"
+        aria-label="Массаж и маркетинг — главная"
+      >
+        <img
+          src="https://static.tildacdn.com/tild3432-3161-4736-a434-393962376635/______.png"
+          alt="Массаж и маркетинг — Анна Широкова"
+        >
+      </a>
+
+      <button
+        class="mm-menu"
+        type="button"
+        aria-label="Открыть меню"
+        aria-expanded="false"
+        aria-controls="mm-navigation"
+      >
+        <i></i>
+        <i></i>
+        <i></i>
+      </button>
+
+      <nav
+        id="mm-navigation"
+        class="mm-nav"
+        aria-label="Навигация"
+      >
+        <a href="#mm-about">Обо мне</a>
+        <a href="#products">Продукты</a>
+        <a href="#club">Клуб</a>
+        <a href="#articles">Статьи</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+    </header>
+
+    <section
+      class="mm-hero"
+      aria-labelledby="mm-title"
+    >
+      <div class="mm-phone-image">
+        <img
+          src="https://static.tildacdn.com/tild3561-3665-4439-a363-393035633463/_____.png"
+          alt="Анна Широкова"
+        >
+      </div>
+
+      <div class="mm-copy">
+        <h1 id="mm-title">
+          <span class="mm-desktop-title">
+            <span class="mm-line">
+              Каким бы ни был
+            </span>
+            <span class="mm-line">
+              ваш массаж —
+            </span>
+          </span>
+
+          <span class="mm-mobile-title">
+            <span class="mm-line">
+              Каким бы ни
+            </span>
+            <span class="mm-line">
+              был ваш
+            </span>
+            <span class="mm-line">
+              массаж —
+            </span>
+          </span>
+
+          <span class="mm-line mm-accent">
+            он обязан быть
+          </span>
+          <span class="mm-line mm-accent">
+            профессиональным
+          </span>
+        </h1>
+
+        <p class="mm-intro">
+          Профессионализм — в подходе:
+          как вы работаете руками,
+          понимаете запрос клиента,
+          объясняете свои действия
+          и выстраиваете практику.
+        </p>
+
+        <div class="mm-actions">
+          <a
+            class="mm-button mm-primary"
+            href="#products"
+          >
+            Продукты
+            <span aria-hidden="true">→</span>
+          </a>
+
+          <a
+            class="mm-button"
+            href="#articles"
+          >
+            Статьи
+          </a>
+        </div>
+      </div>
+
+      <div class="mm-hero-image">
+        <img
+          src="https://static.tildacdn.com/tild6538-6665-4136-b262-376230643162/___.png"
+          alt="Анна Широкова сидит на белом кубе"
+        >
+      </div>
+    </section>
+
+    <section
+      class="mm-about"
+      id="mm-about"
+      aria-labelledby="mm-name"
+    >
+      <div class="mm-about-image">
+        <img
+          src="https://static.tildacdn.com/tild3561-3665-4439-a363-393035633463/_____.png"
+          alt="Анна Широкова в полный рост"
+        >
+      </div>
+
+      <div class="mm-about-copy">
+        <h2 id="mm-name">
+          Анна Широкова
+        </h2>
+
+        <p class="mm-role">
+          Массажист, руководитель студии<br>
+          «Хороший массаж от ТЕМЕД»
+        </p>
+
+        <p class="mm-education">
+          Экономическое, маркетинговое
+          и медицинское образование.<br>
+          Более десяти лет практики.
+        </p>
+
+        <p class="mm-bio">
+          Работаю с клиентами, развиваю
+          и управляю студией, обучаю сотрудников,
+          постоянно совершенствую технику,
+          изучаю маркетинг и экономику массажа.
+          Здесь я делюсь опытом и инструментами,
+          которые помогают массажистам расти
+          профессионально и выстраивать
+          устойчивую практику.
+        </p>
+      </div>
+    </section>
+
+  </div>
+</div>
+
+<script>
+(function () {
+  var root = document.getElementById('mm-home-v2');
+  if (!root) return;
+
+  var button = root.querySelector('.mm-menu');
+  var navigation = root.querySelector('.mm-nav');
+  if (!button || !navigation) return;
+
+  function closeMenu() {
+    navigation.classList.remove('is-open');
+    button.setAttribute('aria-expanded', 'false');
+    button.setAttribute('aria-label', 'Открыть меню');
+  }
+
+  button.addEventListener('click', function () {
+    var open = navigation.classList.toggle('is-open');
+
+    button.setAttribute('aria-expanded', String(open));
+    button.setAttribute(
+      'aria-label',
+      open ? 'Закрыть меню' : 'Открыть меню'
+    );
+  });
+
+  navigation.addEventListener('click', function (event) {
+    if (event.target.closest('a')) closeMenu();
+  });
+
+  document.addEventListener('click', function (event) {
+    var header = root.querySelector('.mm-header');
+    if (header && !header.contains(event.target)) {
+      closeMenu();
+    }
+  });
+
+  root.addEventListener('keydown', function (event) {
+    if (event.key === 'Escape') {
+      closeMenu();
+      button.focus();
+    }
+  });
+
+  window.addEventListener('resize', function () {
+    if (window.innerWidth > 767) closeMenu();
+  });
+})();
+</script>
