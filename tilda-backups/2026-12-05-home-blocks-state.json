@@ -1,0 +1,91 @@
+{
+  "pageId": "153794086",
+  "projectId": "27385956",
+  "blocks": [
+    {
+      "id": "record5151427601",
+      "recordid": "5151427601",
+      "off": "n",
+      "type": "131",
+      "code": "T123"
+    },
+    {
+      "id": "record2676143801",
+      "recordid": "2676143801",
+      "off": "y",
+      "type": "396",
+      "code": "T396"
+    },
+    {
+      "id": "record4255123801",
+      "recordid": "4255123801",
+      "off": "y",
+      "type": "396",
+      "code": "T396"
+    },
+    {
+      "id": "record3063254201",
+      "recordid": "3063254201",
+      "off": "y",
+      "type": "1148",
+      "code": "GL10N"
+    },
+    {
+      "id": "record4257840001",
+      "recordid": "4257840001",
+      "off": "n",
+      "type": "396",
+      "code": "T396"
+    },
+    {
+      "id": "record4264475601",
+      "recordid": "4264475601",
+      "off": "n",
+      "type": "396",
+      "code": "T396"
+    },
+    {
+      "id": "record4263031301",
+      "recordid": "4263031301",
+      "off": "n",
+      "type": "396",
+      "code": "T396"
+    },
+    {
+      "id": "record2675709601",
+      "recordid": "2675709601",
+      "off": "y",
+      "type": "508",
+      "code": "FR101"
+    },
+    {
+      "id": "record3063064701",
+      "recordid": "3063064701",
+      "off": "y",
+      "type": "3",
+      "code": "IM01"
+    },
+    {
+      "id": "record3064023901",
+      "recordid": "3064023901",
+      "off": "y",
+      "type": "1004",
+      "code": "FD401"
+    },
+    {
+      "id": "record4457344801",
+      "recordid": "4457344801",
+      "off": "n",
+      "type": "396",
+      "code": "T396"
+    },
+    {
+      "id": "record3260587001",
+      "recordid": "3260587001",
+      "off": "n",
+      "type": "560",
+      "code": "CN102"
+    }
+  ],
+  "source": "Tilda editor via connected Chromium on Dec 5 2026"
+}
